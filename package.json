@@ -2,12 +2,17 @@
   "name": "platzidate",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "src/index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": [
+    "platzidate",
+    "date",
+    "utilities",
+    "nodejs"
+  ],
+  "author": "Osay Gonzalez <ogonzalezf@gmail.com>",
+  "license": "MIT",
   "type": "commonjs"
 }
